@@ -17,7 +17,7 @@ If your tasks are short, and there are not too much, it can be a good idea to se
 concurrent thread limit, but the threads are reused, so it will be faster than recreating them each time.
 
 **Parameters:**
-- *name*: the name of the thread group, that you will be able to use when creating a new thread (`thread in "the name" ...`)
-- *threadNb*: the maximum concurrent threads for this group, -1 for no limit
+- `name`: the name of the thread group, that you will be able to use when creating a new thread (`thread in "the name" ...`)
+- `threadNb`: the maximum concurrent threads for this group, -1 for no limit
 
 **Returns:** `None`
