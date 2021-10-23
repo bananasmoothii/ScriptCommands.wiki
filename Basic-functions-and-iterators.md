@@ -21,3 +21,5 @@ concurrent thread limit, but the threads are reused, so it will be faster than r
 - `threadNb`: the maximum concurrent threads for this group, -1 for no limit
 
 **Returns:** `None`
+
+test
